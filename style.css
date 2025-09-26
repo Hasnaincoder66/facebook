@@ -1,0 +1,175 @@
+* {
+    margin: 0px;
+}
+
+.countainer {
+    width: 1160px;
+    height: 560px;
+    /* background-color: aqua; */
+    margin-left: 100px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+img {
+    width: 240px;
+    height: 80px;
+    margin-left: 120px;
+    margin-top: 120px;
+    margin-bottom: -15px;
+}
+
+p {
+    font-size: 25px;
+    margin-left: 145px;
+    margin-top: 5px;
+}
+
+.box {
+    width: 400px;
+    height: 430px;
+    background-color: #fff;
+    border: 1px solid #dddfe2;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;  
+    margin-top: -220px;
+    margin-left:580px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+h5 {
+    font-size: 18px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input {
+    width: 350px;
+    height: 50px;
+    padding: 0px 10px;
+    margin-left: 12px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border-color: #CCD0D5;
+}
+
+.eye {
+    margin-left: 350px;
+    margin-top: -55px;
+}
+
+.but button {
+     width: 372px;
+    height: 50px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-left: 13px;
+    background-color: #1877f2;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+}
+
+.but button:hover {
+    cursor: pointer;
+    background-color: #4267b2;
+}
+
+h6 {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 20px;
+    color: #1877f2;
+}
+
+h6:hover {
+    text-decoration: underline;
+    cursor: pointer ;
+}
+
+hr {
+    margin-top: 20px;
+    margin-left: 13px;
+    margin-right: 13px;
+}
+
+.butn button {
+    width: 193px;
+    height: 48px;
+    background-color: #42b72a;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 38px;
+    margin-left: 100px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.butn button:hover {
+    cursor: pointer;
+    background-color: #41a52d;
+}
+
+@media only screen and (max-width: 768px) {
+    .face-logo {
+        width: 400px;
+        margin-left: -12%;
+    }
+
+    p {
+       font-size: 20px;
+       margin-left: 0%;
+    }
+
+    .box {
+        width: 400px;
+        height: 430px;
+        margin-left: 30%;
+    }
+}
+
+
+@media only screen and (max-width:425px) {
+    img {
+        width: 300px;
+        height: 100px;
+        margin-left: 75%;
+        margin-bottom: 10px;
+    }
+
+    p {
+        display: none;
+    }
+
+    .box {
+        width: 400px;
+        height: 430px;
+        margin-top: 0;
+        margin-left: 8%;
+    }
+}
+
+
+@media only screen and (max-width:375px) {
+    img {
+        width: 300px;
+        height: 100px;
+        margin-left: 75%;
+        margin-bottom: 10px;
+    }
+
+    p {
+        display: none;
+    }
+
+    .box {
+        width: 400px;
+        height: 430px;
+        margin-top: 0;
+        margin-left: 8%;
+    }
+}
